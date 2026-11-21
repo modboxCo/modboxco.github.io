@@ -236,6 +236,10 @@ body[data-theme="dark"] .mb-guia{--g-card:#262626;--g-visual:#141414;--g-ink:#ff
 .mb-guia .mb-guia-producto.is-pronto small{color:var(--g-muted)}
 .mb-guia .mb-guia-producto::after{content:"→";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:17px}
 .mb-guia .mb-guia-producto:hover{border-color:var(--g-ink)}
+/* Link de compra de un componente: [mb_comprar item="pro-micro"] */
+.mb-guia .mb-guia-comprar{display:inline-flex;align-items:center;gap:4px;margin-left:6px;padding:2px 10px;border-radius:40px;border:1px solid var(--g-line);background:var(--g-chip);color:var(--g-accent)!important;font-size:12.5px;font-weight:600;line-height:1.6;white-space:nowrap;text-decoration:none!important;vertical-align:1px;transition:border-color .2s ease}
+.mb-guia .mb-guia-comprar::after{content:"↗";font-size:11px}
+.mb-guia .mb-guia-comprar:hover{border-color:var(--g-accent)}
 .mb-guia .mb-guia-archivos__render{display:flex}
 .mb-guia .mb-guia-archivos__render>*{flex:1;margin:0!important}
 .mb-guia .mb-guia-archivos__render .mb-foto-pendiente{height:100%;max-height:none;aspect-ratio:auto;min-height:280px}
